@@ -112,7 +112,7 @@ def header_svg() -> str:
         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{C["panel"]}"/>',
         f'<image href="data:image/jpeg;base64,{portrait}" x="{cx - 170}" y="{cy - 140}" width="340" height="312" clip-path="url(#p)"/>',
         f'<circle cx="{cx}" cy="{cy}" r="{r + 3}" fill="none" stroke="{C["accent"]}" stroke-width="2" filter="url(#glow)"/>',
-        kicker(64, 92, "APPLIED AI ENGINEER  ·  KERALA, INDIA"),
+        kicker(64, 92, "APPLIED AI ENGINEER"),
         text(60, 168, "Jasir Abdul Hameed", size=66, color=C["ink"], font="serif", spacing=-1.5),
         text(64, 220, "I build AI systems, then measure", size=24, color=C["accent_2"], font="sans-bold"),
         text(64, 252, "whether they actually work.", size=24, color=C["accent_2"], font="sans-bold"),
@@ -124,13 +124,13 @@ def header_svg() -> str:
         x += w + 12
     body += [
         f'<circle cx="72" cy="375" r="6" fill="{C["accent"]}" filter="url(#glow)"/>',
-        text(88, 381, "Open to AI / ML and Python roles  ·  B.Tech CSE, 2026  ·  available now", size=16, color=C["ink_2"]),
+        text(88, 381, "Open to AI / ML and Python roles", size=16, color=C["ink_2"]),
     ]
-    return shell(height, body, "Jasir Abdul Hameed, applied AI engineer in Kerala, India. I build AI systems, then measure whether they actually work. Open to AI, ML and Python roles.")
+    return shell(height, body, "Jasir Abdul Hameed, applied AI engineer. I build AI systems, then measure whether they actually work. Open to AI, ML and Python roles.")
 
 
 # ---------- buttons ----------
-BUTTONS = (("portfolio", "Portfolio", True), ("resume", "Resume", True), ("linkedin", "LinkedIn", False),
+BUTTONS = (("portfolio", "Portfolio", True), ("linkedin", "LinkedIn", False),
            ("huggingface", "Hugging Face", False), ("email", "Email", False))
 
 

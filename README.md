@@ -1,8 +1,7 @@
-<a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/header.svg"><img src="./assets/cards/light/header.svg" width="100%" alt="Jasir Abdul Hameed, applied AI engineer in Kerala, India. I build AI systems, then measure whether they actually work. Open to AI, ML and Python roles."></picture></a>
+<a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/header.svg"><img src="./assets/cards/light/header.svg" width="100%" alt="Jasir Abdul Hameed, applied AI engineer. I build AI systems, then measure whether they actually work. Open to AI, ML and Python roles."></picture></a>
 
 <p>
 <a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_portfolio.svg"><img src="./assets/cards/light/btn_portfolio.svg" height="40" alt="Portfolio"></picture></a>
-<a href="https://jasirjru-portfolio.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_resume.svg"><img src="./assets/cards/light/btn_resume.svg" height="40" alt="Resume (PDF)"></picture></a>
 <a href="https://www.linkedin.com/in/jasirjru"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_linkedin.svg"><img src="./assets/cards/light/btn_linkedin.svg" height="40" alt="LinkedIn"></picture></a>
 <a href="https://huggingface.co/jasirjru"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_huggingface.svg"><img src="./assets/cards/light/btn_huggingface.svg" height="40" alt="Hugging Face"></picture></a>
 <a href="mailto:jasirlvl@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_email.svg"><img src="./assets/cards/light/btn_email.svg" height="40" alt="Email jasirlvl@gmail.com"></picture></a>

@@ -1,59 +1,29 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
-  <img src="./light_mode.svg" width="100%" alt="Jasir Abdul Hameed, AI/ML Engineer (Fresher) in Kerala, India.">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/about_dark.svg">
-  <img src="./assets/profile/about_light.svg" width="100%" alt="About: AI application developer building LLM applications in Python, measuring whether they actually work, and documenting what fails. Education: B.Tech Computer Science and Engineering, 2026, MES College of Engineering, Kuttippuram. Target: AI developer, Python and software roles. Work mode: on-site, hybrid or remote, based in Kerala. Available immediately.">
-</picture>
+<a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/header.svg"><img src="./assets/cards/light/header.svg" width="100%" alt="Jasir Abdul Hameed, applied AI engineer in Kerala, India. I build AI systems, then measure whether they actually work. Open to AI, ML and Python roles."></picture></a>
 
 <p>
-<a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn_portfolio_dark.svg"><img src="./assets/profile/btn_portfolio_light.svg" height="40" alt="Portfolio"></picture></a>
-<a href="https://jasirjru-portfolio.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn_resume_dark.svg"><img src="./assets/profile/btn_resume_light.svg" height="40" alt="Resume (PDF)"></picture></a>
-<a href="https://www.linkedin.com/in/jasirjru"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn_linkedin_dark.svg"><img src="./assets/profile/btn_linkedin_light.svg" height="40" alt="LinkedIn"></picture></a>
-<a href="https://huggingface.co/jasirjru"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn_hugging_face_dark.svg"><img src="./assets/profile/btn_hugging_face_light.svg" height="40" alt="Hugging Face"></picture></a>
-<a href="mailto:jasirlvl@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/btn_email_dark.svg"><img src="./assets/profile/btn_email_light.svg" height="40" alt="Email jasirlvl@gmail.com"></picture></a>
+<a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_portfolio.svg"><img src="./assets/cards/light/btn_portfolio.svg" height="40" alt="Portfolio"></picture></a>
+<a href="https://jasirjru-portfolio.vercel.app/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_resume.svg"><img src="./assets/cards/light/btn_resume.svg" height="40" alt="Resume (PDF)"></picture></a>
+<a href="https://www.linkedin.com/in/jasirjru"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_linkedin.svg"><img src="./assets/cards/light/btn_linkedin.svg" height="40" alt="LinkedIn"></picture></a>
+<a href="https://huggingface.co/jasirjru"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_huggingface.svg"><img src="./assets/cards/light/btn_huggingface.svg" height="40" alt="Hugging Face"></picture></a>
+<a href="mailto:jasirlvl@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_email.svg"><img src="./assets/cards/light/btn_email.svg" height="40" alt="Email jasirlvl@gmail.com"></picture></a>
 </p>
 
-### Featured work
+### Featured projects
 
-<a href="https://www.jruva.in"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/work_jruva_dark.svg">
-  <img src="./assets/profile/work_jruva_light.svg" width="100%" alt="Jruva, live public beta at jruva.in: document-QA assistant with hybrid retrieval and failover across three LLM providers.">
-</picture></a>
+<a href="https://jasirjru.github.io/bugtrace/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/project_bugtrace.svg"><img src="./assets/cards/light/project_bugtrace.svg" width="100%" alt="BugTrace: a local AI agent that investigates a broken system step by step and names the root cause. 47% exact root cause on 150 unseen incidents, up from 41%; 66% right when it says it is sure; runs in 3.6 GB of GPU memory on one laptop."></picture></a>
 
-<sub>[Live beta](https://www.jruva.in) · [Benchmark, data and script](https://github.com/jasirjru/jruva-retrieval-eval) · [Source code](https://github.com/jasirjru/jruva)</sub>
+<sub>[Live demo](https://jasirjru.github.io/bugtrace/) · [Code and results](https://github.com/jasirjru/bugtrace)</sub>
 
-<a href="https://www.spaceappschallenge.org/2024/find-a-team/darknova/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/work_nasa_dark.svg">
-  <img src="./assets/profile/work_nasa_light.svg" width="100%" alt="NASA Space Apps Challenge 2024: website developer in six-member Team DarkNova. Global Nominee and People's Choice.">
-</picture></a>
+<a href="https://shoprank-jasirjru.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/project_shoprank.svg"><img src="./assets/cards/light/project_shoprank.svg" width="100%" alt="ShopRank: re-orders product search so the right product comes first. nDCG 0.867 on Amazon's official Shopping Queries test against 0.820 for keyword search; exact match at #1 for 74.7% of searches against 62.7%; 70 ms per search on a laptop CPU with a 32 MB INT8 model."></picture></a>
 
-<sub>[Official team page](https://www.spaceappschallenge.org/2024/find-a-team/darknova/) · [Website source](https://github.com/jasirjru/dark_nova)</sub>
+<sub>[Live demo](https://shoprank-jasirjru.vercel.app) · [Code and results](https://github.com/jasirjru/shoprank) · [Model](https://huggingface.co/jasirjru/shoprank-reranker-minilm-int8)</sub>
 
-<br>
+<a href="https://www.jruva.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/project_jruva.svg"><img src="./assets/cards/light/project_jruva.svg" width="100%" alt="Jruva: a document Q&A assistant in public beta at jruva.in that answers from your files and keeps answering when an LLM provider fails. Failover across 3 LLM providers with a circuit breaker; MRR 0.90 for hybrid retrieval on a 90-query benchmark."></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/principles_dark.svg">
-  <img src="./assets/profile/principles_light.svg" width="100%" alt="How I work: evidence first, every result links to its data, scripts or tests; report failures, negative results are documented with the next fix; guardrails, validation, artifact checks, CI, accessibility and security scans.">
-</picture>
+<sub>[Live beta](https://www.jruva.in) · [Code](https://github.com/jasirjru/jruva) · [Retrieval benchmark](https://github.com/jasirjru/jruva-retrieval-eval)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/roadmap_dark.svg">
-  <img src="./assets/profile/roadmap_light.svg" width="100%" alt="Next: ML foundations, rebuilding a churn model from scratch with XGBoost; Jruva eval, running a 240-question held-out test on Jruva retrieval.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/principles.svg"><img src="./assets/cards/light/principles.svg" width="100%" alt="How I work: evidence first, every result links to the data, scripts and tests behind it; failures shown, misses sit next to the wins with what I would fix next; tested once, test sets are kept aside and scored a single time."></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/stack_dark.svg">
-  <img src="./assets/profile/stack_light.svg" width="100%" alt="Technical stack. AI and ML: Python, NumPy, retrieval evaluation. LLM: RAG, embeddings, LLM APIs, evaluation. Build: FastAPI, Pydantic, Next.js, React. Data: Qdrant, PostgreSQL, BM25. Tools: Git, GitHub Actions, pytest.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/tools.svg"><img src="./assets/cards/light/tools.svg" width="100%" alt="Tools I use. AI and ML: PyTorch, Hugging Face, ONNX Runtime, llama.cpp, scikit-learn. LLM apps: RAG, agents, evaluation, QLoRA fine-tuning. Build: Python, FastAPI, Pydantic, Next.js, GitHub Actions, pytest. Data: Qdrant, PostgreSQL, BM25."></picture>
 
-### Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jasirjru/jasirjru/gh-pages/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/jasirjru/jasirjru/gh-pages/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving across Jasir's real GitHub contribution calendar.">
-</picture>
-
-<sub>Cards and animations are generated by <a href="generate_profile.py">generate_profile.py</a> (daily) and Platane/snk (every 12 hours) with GitHub Actions. Motion is disabled when your system prefers reduced motion.</sub>
+<sub>Also built: [DomainTune](https://github.com/jasirjru/DomainTune) (QLoRA fine-tune of Qwen2.5-1.5B for support-ticket triage) · [CustomerIQ](https://github.com/jasirjru/CustomerIQ) (churn-scoring API) · NASA Space Apps Challenge 2024, Global Nominee and People's Choice with Team DarkNova ([team page](https://www.spaceappschallenge.org/2024/find-a-team/darknova/), [website code](https://github.com/jasirjru/dark_nova))</sub>

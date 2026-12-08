@@ -1,4 +1,4 @@
-<a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/header.svg"><img src="./assets/cards/light/header.svg" width="100%" alt="Jasir Abdul Hameed, applied AI engineer. I build AI systems, then measure whether they actually work. Open to AI, ML and Python roles."></picture></a>
+<a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/header.svg?v=2"><img src="./assets/cards/light/header.svg?v=2" width="100%" alt="Jasir Abdul Hameed, applied AI engineer. I build AI systems, then measure whether they actually work. Open to AI, ML and Python roles."></picture></a>
 
 <p>
 <a href="https://jasirjru-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/dark/btn_portfolio.svg"><img src="./assets/cards/light/btn_portfolio.svg" height="40" alt="Portfolio"></picture></a>
